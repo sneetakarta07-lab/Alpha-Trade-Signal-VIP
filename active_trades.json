@@ -1,16 +1,6 @@
 {
     "version": 2,
     "active": {
-        "BITCOIN (BTC/USD)": {
-            "ticker": "BTC-USD",
-            "signal_type": "\ud83d\udd34 SNIPER SELL",
-            "entry": 59497.3984375,
-            "tp1": 59075.27430575203,
-            "tp2": 58576.40033186806,
-            "sl": 59497.3984375,
-            "tp1_hit": true,
-            "time": "2026-11-28T09:56:10.489691+00:00"
-        },
         "ETHEREUM (ETH/USD)": {
             "ticker": "ETH-USD",
             "signal_type": "\ud83d\udd34 SNIPER SELL",
@@ -29,12 +19,12 @@
         "GOLD (XAU/USD)": "2026-11-19T19:24:20.584002+00:00",
         "EUR/USD": "2026-10-29T21:39:24.946486+00:00",
         "USD/JPY": "2026-11-01T09:38:14.102214+00:00",
-        "BITCOIN (BTC/USD)": "2026-11-17T12:23:16.919232+00:00",
+        "BITCOIN (BTC/USD)": "2026-11-28T23:53:31.071570+00:00",
         "ETHEREUM (ETH/USD)": "2026-11-14T19:02:02.409699+00:00"
     },
     "stats": {
         "wins": 17,
         "losses": 1,
-        "be": 10
+        "be": 11
     }
 }
