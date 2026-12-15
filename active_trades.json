@@ -1,8 +1,19 @@
 {
     "version": 2,
-    "active": {},
-    "daily_count": 0,
-    "date": "2026-12-11",
+    "active": {
+        "USD/JPY": {
+            "ticker": "JPY=X",
+            "signal_type": "\ud83d\udfe2 SNIPER BUY",
+            "entry": 161.86399841308594,
+            "tp1": 162.00012292165965,
+            "tp2": 162.1609973408831,
+            "sl": 161.56699948528876,
+            "tp1_hit": false,
+            "time": "2026-12-15T06:18:13.054721+00:00"
+        }
+    },
+    "daily_count": 1,
+    "date": "2026-12-15",
     "cooldowns": {
         "GBP/USD": "2026-12-02T03:21:36.189699+00:00",
         "GOLD (XAU/USD)": "2026-11-19T19:24:20.584002+00:00",
