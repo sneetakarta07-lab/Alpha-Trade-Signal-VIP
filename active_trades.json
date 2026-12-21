@@ -1,8 +1,19 @@
 {
     "version": 2,
-    "active": {},
-    "daily_count": 0,
-    "date": "2026-12-20",
+    "active": {
+        "EUR/USD": {
+            "ticker": "EURUSD=X",
+            "signal_type": "\ud83d\udd34 SNIPER SELL",
+            "entry": 1.0680338144302368,
+            "tp1": 1.0668992072580856,
+            "tp2": 1.0655583078728161,
+            "sl": 1.0705093209876575,
+            "tp1_hit": false,
+            "time": "2026-12-21T08:34:24.625718+00:00"
+        }
+    },
+    "daily_count": 1,
+    "date": "2026-12-21",
     "cooldowns": {
         "GBP/USD": "2026-12-02T03:21:36.189699+00:00",
         "GOLD (XAU/USD)": "2026-11-19T19:24:20.584002+00:00",
