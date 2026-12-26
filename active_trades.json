@@ -1,8 +1,19 @@
 {
     "version": 2,
-    "active": {},
+    "active": {
+        "BITCOIN (BTC/USD)": {
+            "ticker": "BTC-USD",
+            "signal_type": "\ud83d\udfe2 SNIPER BUY",
+            "entry": 50011.3515625,
+            "tp1": 50446.39281416945,
+            "tp2": 50960.53247523334,
+            "sl": 49030.13870700695,
+            "tp1_hit": false,
+            "time": "2026-12-26T01:35:42.090942+00:00"
+        }
+    },
     "daily_count": 1,
-    "date": "2026-12-21",
+    "date": "2026-12-26",
     "cooldowns": {
         "GBP/USD": "2026-12-02T03:21:36.189699+00:00",
         "GOLD (XAU/USD)": "2026-11-19T19:24:20.584002+00:00",
